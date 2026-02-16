@@ -12,7 +12,7 @@ __"Game" Logo__
 
 # Members
 
-_**Design**:_ _Pau Gallego_ 
+_**Game Lvl Designer - Sub Dev - QA - Technical artist - 2D Artist**:_ _Pau Gallego_ 
 * Github: [pau-gallego](http://github.com/pauot16)
 
 _**Design**:_ _Erik Argemí_ 
