@@ -8,4 +8,9 @@ __"Game" Logo__
 
 # Game Description
 
-"Game" es un juego 2D RPG lineal con estilo pixel art. Controlas a un niño enviado al supermercado por su madre, los eventos suceden en la tienda y las cosas se ponen LOCAS. Domina los efectos de estado, optimiza a tu personaje enfrenta los enemigos mas alocados y pega a alguna que otra abuela. En este juego atraviesas cada piso combatiendo a sus respectivos enemigos adaptados a cada zona y descubre poco a poco los secretos de la tienda y su historia.
+“Game” is a linear 2D RPG game with pixel art style. You control a boy sent to the supermarket by his mother, events take place in the store, and things get CRAZY. Master status effects, optimize your character, face the craziest enemies, and maby hit someone's grandmother. In this game, you go through each floor fighting the respective enemies adapted to each area and gradually discover the secrets of the store and its history.
+
+# Members
+
+_**Design**:_ _Pau Gallego_ 
+* Github: [pau-gallego](http://github.com/pauot16)
