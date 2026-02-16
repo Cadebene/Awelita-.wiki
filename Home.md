@@ -34,4 +34,12 @@ _**Design**:_ _David Garcia_
 
 # Index
 
+* [General Analysis]()
 
+* [Design]()
+
+* [UI]()
+
+* [Audio]()
+
+* [Art]()
