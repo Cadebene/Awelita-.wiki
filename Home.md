@@ -12,22 +12,22 @@ __"Game" Logo__
 
 # Members
 
-_**Game Lvl Designer - Sub Dev - QA - Technical artist - 2D Artist**:_ _Pau Gallego_ 
+_**Game & Lvl Designer - Sub Dev - QA - Technical artist - 2D Artist**:_ _Pau Gallego_ 
 * Github: [pau-gallego](http://github.com/pauot16)
 
-_**Design**:_ _Erik Argemí_ 
+_**Main Developer - QA - Technical team leader**:_ _Erik Argemí_ 
 * Github: [erik-argemi](https://github.com/ErikArgemi)
 
-_**Design**:_ _Biel Cadenas_ 
+_**Game & Lvl Designer - Sub Dev - QA - 2D Artist**:_ _Biel Cadenas_ 
 * Github: [biel-cadenas](https://github.com/Cadebene)
 
-_**Design**:_ _Adri Puerto_ 
+_**Main Developer - QA - Audio**:_ _Adri Puerto_ 
 * Github: [adria-puerto](https://github.com/AdriPuerto06)
 
-_**Design**:_ _Adam Molina_ 
+_**QA - Audio - Technical Documents writer - Sub Dev**:_ _Adam Molina_ 
 * Github: [adam-molina](https://github.com/Adomusss)
 
-_**Design**:_ _David Garcia_ 
+_**Main Developer - QA - Audio**:_ _David Garcia_ 
 * Github: [david-garcia](https://github.com/chamardo)
 
 
