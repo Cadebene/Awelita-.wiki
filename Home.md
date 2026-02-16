@@ -14,3 +14,18 @@ __"Game" Logo__
 
 _**Design**:_ _Pau Gallego_ 
 * Github: [pau-gallego](http://github.com/pauot16)
+
+_**Design**:_ _Erik Argemí_ 
+* Github: [erik-argemi](https://github.com/ErikArgemi)
+
+_**Design**:_ _Biel Cadenas_ 
+* Github: [biel-cadenas](https://github.com/Cadebene)
+
+_**Design**:_ _Adri Puerto_ 
+* Github: [adria-puerto](https://github.com/AdriPuerto06)
+
+_**Design**:_ _Adam Molina_ 
+* Github: [adam-molina](https://github.com/Adomusss)
+
+_**Design**:_ _David Garcia_ 
+* Github: [david-garcia](https://github.com/chamardo)
