@@ -34,7 +34,7 @@ _**Main Developer - QA - Audio**:_ _David Garcia_
 
 # Index
 
-* [General Analysis]()
+* [General Analysis](https://github.com/Cadebene/Awelita-/wiki/General-Analysis)
 
 * [Design]()
 
